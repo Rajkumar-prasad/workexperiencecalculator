@@ -14,9 +14,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-11-27 - Какво е удостоверение УП-3 и как да го получа -> /blog/kakvo-e-udostoverenie-up-3/
 - [x] 2026-11-28 - Как да получа ПИК от НОИ - на гише и онлайн -> /blog/kak-da-polucha-pik-ot-noi/
 - [x] 2026-11-29 - Платен годишен отпуск: колко дни ми се полагат и как се смятат -> /blog/platen-godishen-otpusk-kolko-dni/
+- [x] 2026-11-30 - Обезщетение при пенсиониране: кога са 2 и кога 6 заплати -> /blog/obezshtetenie-pri-pensionirane-2-ili-6-zaplati/
 
 ## Queue (in order)
-- [ ] Обезщетение при пенсиониране: кога са 2 и кога 6 заплати | supports: /stazh-za-pensia/ , /
 - [ ] Как да откупя осигурителен стаж за пенсия | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
 - [ ] Зачита ли се болничният за трудов и осигурителен стаж | supports: /osiguritelen-stazh/ , /
 - [ ] Зачита ли се майчинството за стаж | supports: /osiguritelen-stazh/ , /stazh-za-pensia/
