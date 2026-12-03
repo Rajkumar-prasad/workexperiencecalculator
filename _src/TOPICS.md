@@ -17,9 +17,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-11-30 - Обезщетение при пенсиониране: кога са 2 и кога 6 заплати -> /blog/obezshtetenie-pri-pensionirane-2-ili-6-zaplati/
 - [x] 2026-12-01 - Как да откупя осигурителен стаж за пенсия: цена и стъпки -> /blog/kak-da-otkupya-osiguritelen-stazh/
 - [x] 2026-12-02 - Зачита ли се болничният за трудов и осигурителен стаж -> /blog/zachita-li-se-bolnichniyat-za-stazh/
+- [x] 2026-12-03 - Зачита ли се майчинството за трудов и осигурителен стаж -> /blog/zachita-li-se-maychinstvoto-za-stazh/
 
 ## Queue (in order)
-- [ ] Зачита ли се майчинството за стаж | supports: /osiguritelen-stazh/ , /stazh-za-pensia/
 - [ ] Как да проверя трудовия си договор в регистъра на НАП | supports: /
 - [ ] Изгубена трудова книжка - какво да направя | supports: / , /sbor-na-trudov-stazh/
 - [ ] Неплатен отпуск - как влияе на стажа | supports: /osiguritelen-stazh/ , /
