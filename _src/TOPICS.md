@@ -18,9 +18,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-12-01 - Как да откупя осигурителен стаж за пенсия: цена и стъпки -> /blog/kak-da-otkupya-osiguritelen-stazh/
 - [x] 2026-12-02 - Зачита ли се болничният за трудов и осигурителен стаж -> /blog/zachita-li-se-bolnichniyat-za-stazh/
 - [x] 2026-12-03 - Зачита ли се майчинството за трудов и осигурителен стаж -> /blog/zachita-li-se-maychinstvoto-za-stazh/
+- [x] 2026-12-04 - Как да проверя трудовия си договор в НАП онлайн -> /blog/kak-da-proverya-trudoviya-si-dogovor-v-nap/
 
 ## Queue (in order)
-- [ ] Как да проверя трудовия си договор в регистъра на НАП | supports: /
 - [ ] Изгубена трудова книжка - какво да направя | supports: / , /sbor-na-trudov-stazh/
 - [ ] Неплатен отпуск - как влияе на стажа | supports: /osiguritelen-stazh/ , /
 - [ ] Зачита ли се граждански договор за трудов стаж | supports: / , /osiguritelen-stazh/
