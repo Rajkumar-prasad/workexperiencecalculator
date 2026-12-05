@@ -19,9 +19,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-12-02 - Зачита ли се болничният за трудов и осигурителен стаж -> /blog/zachita-li-se-bolnichniyat-za-stazh/
 - [x] 2026-12-03 - Зачита ли се майчинството за трудов и осигурителен стаж -> /blog/zachita-li-se-maychinstvoto-za-stazh/
 - [x] 2026-12-04 - Как да проверя трудовия си договор в НАП онлайн -> /blog/kak-da-proverya-trudoviya-si-dogovor-v-nap/
+- [x] 2026-12-05 - Изгубена трудова книжка - какво да направя стъпка по стъпка -> /blog/izgubena-trudova-knizhka/
 
 ## Queue (in order)
-- [ ] Изгубена трудова книжка - какво да направя | supports: / , /sbor-na-trudov-stazh/
 - [ ] Неплатен отпуск - как влияе на стажа | supports: /osiguritelen-stazh/ , /
 - [ ] Зачита ли се граждански договор за трудов стаж | supports: / , /osiguritelen-stazh/
 - [ ] Осигурителен стаж при самоосигуряване - как се смята | supports: /osiguritelen-stazh/
