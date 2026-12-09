@@ -23,9 +23,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-12-06 - Неплатен отпуск и стаж - кога се зачита и кога не -> /blog/neplaten-otpusk-i-stazh/
 - [x] 2026-12-07 - Зачита ли се граждански договор за трудов стаж и пенсия -> /blog/grazhdanski-dogovor-i-trudov-stazh/
 - [x] 2026-12-08 - Осигурителен стаж при самоосигуряване - как се смята -> /blog/osiguritelen-stazh-pri-samoosiguryavane/
+- [x] 2026-12-09 - Как се изчислява пенсията - формула, коефициент и пример -> /blog/kak-se-izchislyava-razmerat-na-pensiyata/
 
 ## Queue (in order)
-- [ ] Как се изчислява размерът на пенсията (индивидуален коефициент) | supports: /stazh-za-pensia/
 - [ ] Пенсия на 67 години с 15 години стаж - кой има право | supports: /stazh-za-pensia/
 - [ ] Първа и втора категория труд - как се превръща стажът | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
 - [ ] Стаж в чужбина и пенсия в България | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
