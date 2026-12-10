@@ -24,9 +24,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-12-07 - Зачита ли се граждански договор за трудов стаж и пенсия -> /blog/grazhdanski-dogovor-i-trudov-stazh/
 - [x] 2026-12-08 - Осигурителен стаж при самоосигуряване - как се смята -> /blog/osiguritelen-stazh-pri-samoosiguryavane/
 - [x] 2026-12-09 - Как се изчислява пенсията - формула, коефициент и пример -> /blog/kak-se-izchislyava-razmerat-na-pensiyata/
+- [x] 2026-12-10 - Пенсия на 67 години с 15 години стаж - кой има право -> /blog/pensiya-na-67-godini-s-15-godini-stazh/
 
 ## Queue (in order)
-- [ ] Пенсия на 67 години с 15 години стаж - кой има право | supports: /stazh-za-pensia/
 - [ ] Първа и втора категория труд - как се превръща стажът | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
 - [ ] Стаж в чужбина и пенсия в България | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
 - [ ] Клас прослужено време при смяна на работа | supports: /klas-prosluzheno-vreme/
