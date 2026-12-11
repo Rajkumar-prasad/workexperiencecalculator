@@ -25,9 +25,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-12-08 - Осигурителен стаж при самоосигуряване - как се смята -> /blog/osiguritelen-stazh-pri-samoosiguryavane/
 - [x] 2026-12-09 - Как се изчислява пенсията - формула, коефициент и пример -> /blog/kak-se-izchislyava-razmerat-na-pensiyata/
 - [x] 2026-12-10 - Пенсия на 67 години с 15 години стаж - кой има право -> /blog/pensiya-na-67-godini-s-15-godini-stazh/
+- [x] 2026-12-11 - Първа и втора категория труд - как се превръща стажът -> /blog/parva-i-vtora-kategoriya-trud-prevrashtane-na-stazha/
 
 ## Queue (in order)
-- [ ] Първа и втора категория труд - как се превръща стажът | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
 - [ ] Стаж в чужбина и пенсия в България | supports: /stazh-za-pensia/ , /osiguritelen-stazh/
 - [ ] Клас прослужено време при смяна на работа | supports: /klas-prosluzheno-vreme/
 - [ ] Как да прочета фиша за заплата ред по ред | supports: /klas-prosluzheno-vreme/
