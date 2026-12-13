@@ -36,5 +36,15 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [ ] Служебен стаж на държавните служители - как се изчислява | supports: / , /klas-prosluzheno-vreme/
 - [ ] Трудов стаж за учители - как се признава | supports: / , /klas-prosluzheno-vreme/
 - [ ] Как да изчисля колко години ми остават до пенсия | supports: /stazh-za-pensia/
+- [ ] Обезщетение при съкращение - колко заплати се полагат и как се смятат | supports: /
+- [ ] Зачита ли се военната служба за трудов и осигурителен стаж | supports: /osiguritelen-stazh/
+- [ ] Пенсия за инвалидност - как стажът влияе на размера ѝ | supports: /stazh-za-pensia/
+- [ ] Ранно пенсиониране - кога мога да се пенсионирам по-рано | supports: /stazh-za-pensia/
+- [ ] Трудов стаж при два трудови договора едновременно | supports: /sbor-na-trudov-stazh/
+- [ ] Как да проверя осигуровките си в НАП онлайн | supports: /osiguritelen-stazh/
+- [ ] Работа след пенсиониране - как да преизчисля пенсията с новия стаж | supports: /stazh-za-pensia/
+- [ ] Изпитателен срок - зачита ли се за трудов стаж и клас | supports: / , /klas-prosluzheno-vreme/
+- [ ] Зачита ли се времето като безработен за осигурителен стаж | supports: /osiguritelen-stazh/
+- [ ] Какво е удостоверение УП-2 и кога ми трябва | supports: /stazh-za-pensia/
 
 When the queue has fewer than 7 topics left, add 10 new how-to topics at the end, based on what Bulgarians search about трудов стаж, осигурителен стаж, пенсия and заплата. Never repeat a published topic or search intent.
