@@ -29,9 +29,9 @@ If a topic turns out to be unverifiable or outdated after research, mark it `[sk
 - [x] 2026-12-12 - Стаж в чужбина и пенсия в България - как се зачита -> /blog/stazh-v-chuzhbina-i-pensiya-v-balgariya/
 - [x] 2026-12-13 - Клас прослужено време при смяна на работа - какво се запазва -> /blog/klas-prosluzheno-vreme-pri-smyana-na-rabota/
 - [x] 2026-12-14 - Как да прочета фиша за заплата - ред по ред с пример -> /blog/kak-da-procheta-fisha-za-zaplata/
+- [x] 2026-12-15 - Обезщетение за безработица - колко месеца според стажа -> /blog/obezshtetenie-za-bezrabotitsa-i-stazh/
 
 ## Queue (in order)
-- [ ] Обезщетение за безработица - как зависи от стажа | supports: /osiguritelen-stazh/
 - [ ] Минимален осигурителен доход - какво означава за пенсията ми | supports: /stazh-za-pensia/
 - [ ] Служебен стаж на държавните служители - как се изчислява | supports: / , /klas-prosluzheno-vreme/
 - [ ] Трудов стаж за учители - как се признава | supports: / , /klas-prosluzheno-vreme/
